@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MoodTunes</string>
+    <string name="mood_prompt_title">How are you feeling right now?</string>
+    <string name="mood_prompt_subtitle">Gck Music Player will match your playlist and colors to it</string>
+    <string name="no_songs_title">No songs found for this mood</string>
+    <string name="no_songs_subtitle_prefix">No music found on this phone, or every song has been re-tagged away from </string>
+    <string name="no_songs_subtitle_suffix"> using the \u22EE menu</string>
+    <string name="select_the_mood_category_based_on_your_current_mood">Select The Mood Category Based On Your Current Mood</string>
+</resources>
